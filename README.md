@@ -213,4 +213,4 @@ This repository serves as the official landing page for Cyberlink MediaEspresso.
 **Get the most recent version of Cyberlink MediaEspresso today!**
 
 ---
-**Last updated:** 2026-12-06 03:02:31 UTC
+**Last updated:** 2026-12-06 12:58:47 UTC
